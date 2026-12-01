@@ -18,10 +18,22 @@ jobs:
           python - <<'PY'
           from brand.layout_engine import render
           from PIL import Image
-          for i in range(1,11):
+          samples=[
+              ("Freie Räume. Auf einen Blick.","roomly","Raumplanung für Schulen und Unternehmen."),
+              ("Weniger Aufwand. Mehr Möglichkeiten.",None,""),
+              ("Vom Menü zur Reservierung.","tavola","Digitale Präsenz für die Gastronomie."),
+              ("Digitalisierung beginnt beim Prozess.",None,"Erst Abläufe verstehen. Dann passende Software entwickeln."),
+              ("Feedback sichtbar machen.","insight","Mitarbeiterbefragungen zentral auswerten."),
+              ("Digital solutions. Simplified.",None,""),
+              ("Zwei Lösungen. Zwei Aufgaben.","roomly",""),
+              ("Ein Portal für dein Team.","employio","Interne Abläufe zentral organisieren."),
+              ("Informationen überall verteilt?",None,"Ein zentraler digitaler Arbeitsplatz."),
+              ("Deine Idee. Unsere digitale Lösung.",None,"")
+          ]
+          for i,(headline,product,detail) in enumerate(samples,1):
               for vertical in (False,True):
                   p=f'/tmp/layouts/{i:02}-{vertical}.png'
-                  render(i,'Digitale Lösungen. Einfach gedacht.',p,'roomly' if i in (1,3,5,7,8) else None,vertical)
+                  render(i,headline,p,product,vertical,detail,second_product='employio' if i==7 else None)
                   assert Image.open(p).size==(1080,1920 if vertical else 1350)
           PY
       - uses: actions/upload-artifact@v4
