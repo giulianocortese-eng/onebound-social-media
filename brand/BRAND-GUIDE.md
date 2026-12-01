@@ -16,3 +16,6 @@ Source: Safari Web Inspector screenshots, 2026-12-01; approved TAVOLA editorial 
 
 ## Editorial rules
 Original ONEBOUND logo; subtle grid and fine lines; approved TAVOLA editorial device composition; varied layouts; no excessive empty space. Only authentic official demo screenshots or recordings, never AI-generated or reconstructed product UI, even in drafts. Remove browser chrome, tabs, addresses and private information. Public repository: only public-safe assets; no credentials or confidential information. Demo disclosure on every product scene: DEMO VERSION · FICTIONAL DATA. Alle Namen, Zahlen und Beispieldaten sind frei erfunden. Include disclosure in caption. Swiss German orthography. Reject unverified media. Feed 1080x1350; reels 1080x1920. Font licensing must be checked before bundling font files. This guide documents requirements; renderer compliance requires separate testing.
+
+## Product logos
+Use original uploaded INSIGHT. white wordmark and bars on dark background; Roomly original icon and wordmark only, exclude 'Schulinterne Plattform'; Employio original icon and wordmark. TAVOLA has no logo: use plain Instrument Sans product name, never invent a logo. Preserve original logo colors and shapes; crop only. Uploaded screenshot crops are not vector originals.
