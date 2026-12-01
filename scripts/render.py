@@ -2,14 +2,15 @@ import json, re, subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT=Path(__file__).resolve().parents[1]
+LOGO=next((p for p in sorted((ROOT/"assets").glob("*")) if p.is_file() and p.stem.lower()=="logo" and p.suffix.lower() in (".png",".jpg",".jpeg")),None)
 def render(text, dest, vertical=False, layout=0, number=""):
     w,h=1080,1920 if vertical else 1350
     im=Image.new("RGB",(w,h),"white")
     d=ImageDraw.Draw(im)
     def font(n,b=True):
         return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans"+("-Bold" if b else "")+".ttf",n)
-    logo=ROOT/"assets/logo.png"
-    if logo.exists():
+    logo=LOGO
+    if logo is not None:
         l=Image.open(logo).convert("RGBA"); l.thumbnail((220,140)); im.paste(l,(80,80),l)
     else:
         d.text((80,80),"ONEBOUND",font=font(32),fill="black")
@@ -40,7 +41,7 @@ for p in sorted((ROOT/"content").glob("*.json")):
     if not re.fullmatch(r"[a-z0-9-]+",slug): raise ValueError("Invalid id")
     kind=job["type"]
     if kind not in ("post","carousel","story","reel"): raise ValueError("Invalid type")
-    if not job.get("test") and not (ROOT/"assets/logo.png").exists(): raise ValueError("Original logo required")
+    if not job.get("test") and LOGO is None: raise ValueError("Original logo required")
     out=ROOT/"media"/slug; out.mkdir(parents=True,exist_ok=True)
     frames=job["slides"]
     if not frames or len(frames)>10: raise ValueError("Invalid slide count")
