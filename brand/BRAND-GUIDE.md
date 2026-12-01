@@ -19,3 +19,6 @@ Original ONEBOUND logo; subtle grid and fine lines; approved TAVOLA editorial de
 
 ## Product logos
 Use original uploaded INSIGHT. white wordmark and bars on dark background; Roomly original icon and wordmark only, exclude 'Schulinterne Plattform'; Employio original icon and wordmark. TAVOLA has no logo: use plain Instrument Sans product name, never invent a logo. Preserve original logo colors and shapes; crop only. Uploaded screenshot crops are not vector originals.
+
+## Master design approval (2026-12-01)
+User approved layouts 01–09: Product Showcase, Bold Typography, Website Showcase, Educational Content, Feature Spotlight, Brand Awareness, Product Comparison, Behind the Product, Problem & Solution. Layout 10 Call to Action requires revision. Feed and reels: Projekt starten — Link in Bio, onebound.ch; no misleading clickable graphic buttons. Stories: real link sticker to https://onebound.ch where supported, otherwise manual sticker insertion or profile-link CTA. Original Instrument Sans remains mandatory before production. Layout approval does not establish renderer compliance or media upload.
