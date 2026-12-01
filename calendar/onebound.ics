@@ -7,14 +7,29 @@ X-WR-CALNAME:ONEBOUND - Social Media
 X-WR-TIMEZONE:Europe/Zurich
 BEGIN:VEVENT
 UID:metricool-448656315@onebound.ch
-DTSTAMP:20261201T041400Z
+DTSTAMP:20261201T060000Z
+SEQUENCE:1
 DTSTART:20261201T170000Z
 DTEND:20261201T171500Z
 SUMMARY:Instagram Post - Digitalisierung vereinfachen
-DESCRIPTION:Automatische Veröffentlichung eingeplant.
+DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau
+ : https://static.metricool.com/planner/202612/8474456-file-1220219960615
+ 2086944.png\n\nMetricool: https://app.metricool.com/planner/calendar?blo
+ gId=8474456&openWithPostUuid=6517341367182249200\n\nCaption:\nDigitalisi
+ erung muss nicht kompliziert sein.\n\nWarum sollten sich Unternehmen an 
+ Software anpassen\, wenn sich Software auch an Unternehmen anpassen kann
+ ?\n\nONEBOUND entwickelt moderne Websites\, individuelle Software\, Mita
+ rbeiterportale\, Buchungssysteme und intelligente Automatisierungen.\n\n
+ Was würdest du in deinem Unternehmen gerne vereinfachen?\n\nEntdecke un
+ sere Lösungen auf onebound.ch oder schreib uns direkt eine Nachricht.\n
+ \nONEBOUND — Digital solutions. Simplified.\n\n#onebound #digitalisier
+ ung #digitalagentur #webdesignschweiz #softwareentwicklung #automatisier
+ ung #kmu
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/8474
+ 456-file-12202199606152086944.png
+URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPos
+ tUuid=6517341367182249200
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://app.metricool.com/planner/calendar?blogId=8474456&
- openWithPostUuid=6517341367182249200
 END:VEVENT
 END:VCALENDAR
