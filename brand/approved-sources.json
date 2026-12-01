@@ -1,0 +1,22 @@
+{
+  "policy": "Only reviewed original product screenshots; no generated product UI",
+  "sources": {
+    "roomly": {
+      "path": "assets/approved-demos/roomly.png",
+      "git_blob_sha": "133f530c71c661b33da6b38789857d0687f8bab2"
+    },
+    "employio": {
+      "path": "assets/approved-demos/employio.png",
+      "git_blob_sha": "a73411cf1c12b30c81d7c16745d1bc3e24a50cc5"
+    },
+    "insight": {
+      "path": "assets/approved-demos/insight.png",
+      "git_blob_sha": "d05137f7abbca65442edf5df50fd06e5e89a4e45"
+    },
+    "tavola": {
+      "path": "assets/approved-demos/tavola.png",
+      "git_blob_sha": "d718e22927d45beabee8199f6391f39c0b96021f"
+    }
+  },
+  "disclosure": "Alle Namen, Zahlen und Beispieldaten sind frei erfunden."
+}
