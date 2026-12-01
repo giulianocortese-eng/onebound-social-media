@@ -38,13 +38,13 @@ def render(layout, headline, dest, product=None, vertical=False, detail="", seco
             txt="\n".join(lines)
             b=d.multiline_textbbox((0,0),txt,font=f,spacing=12)
             if b[2]<=width and b[3]-b[1]<=height:
-                d.multiline_text((x,y),txt,font=f,fill=color,spacing=12); return
+                d.multiline_text((x,y-b[1]),txt,font=f,fill=color,spacing=12); return
         raise ValueError("Text overflow")
     header=260 if vertical else 165
     shift=header-165
     d.line((65,header,1015,header),fill="#d8d6d3",width=2)
     labels=["PRODUCT SHOWCASE","PERSPEKTIVE","WEBSITE SHOWCASE","WISSEN","FEATURE","ONEBOUND","VERGLEICH","BEHIND THE PRODUCT","PROBLEM / LÖSUNG","PROJEKT STARTEN"]
-    d.text((1015,85+shift),labels[layout-1],font=font(24,False),fill=MUTED,anchor="ra")
+    d.text((1015,85+shift),(product.upper()+" / "+labels[layout-1]) if product and layout!=7 else labels[layout-1],font=font(24,False),fill=MUTED,anchor="ra")
     footer=h-300 if vertical else h-105
     bottom=footer-125 if product else footer-45
     if product:
