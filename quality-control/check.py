@@ -21,6 +21,7 @@ def check(manifest):
             assert item["source_sha256"] in m["approved_source_hashes"], "Unapproved source"
             assert item["demo_disclosure_reviewed"] is True, "Missing disclosure review"
     assert m["frames"], "No frames"
+    assert len(m["frames"]) == (1 if m["format"] in ("feed","story") else len(m["frames"])), "Unexpected frame count"
     if m["format"]=="reel":
         p=(root/m["video"]).resolve()
         assert p.is_relative_to(root), "Invalid video path"
