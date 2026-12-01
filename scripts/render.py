@@ -3,7 +3,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT=Path(__file__).resolve().parents[1]
 LOGO=next((p for p in sorted((ROOT/"assets").glob("*")) if p.is_file() and p.stem.lower() in ("logo","img_7911") and p.suffix.lower() in (".png",".jpg",".jpeg")),None)
-def render(text, dest, vertical=False, layout=0, number=""):
+def render(text, dest, vertical=False, layout=0, number="", demo=None):
     w,h=1080,1920 if vertical else 1350
     im=Image.new("RGB",(w,h),"white")
     d=ImageDraw.Draw(im)
@@ -26,14 +26,19 @@ def render(text, dest, vertical=False, layout=0, number=""):
             lines.append(line)
         s="\n".join(lines)
         b=d.multiline_textbbox((0,0),s,font=f,spacing=16)
-        if b[2]<=920 and b[3]-b[1]<h-500: break
+        if b[2]<=920 and b[3]-b[1]<(int(h*0.40)-300 if demo else h-500): break
     else: raise ValueError("Text too long")
-    y=(h-(b[3]-b[1]))//2
+    y=240 if demo else (h-(b[3]-b[1]))//2
     if layout%2: d.rectangle((80,y-70,200,y-58),fill="black")
     d.multiline_text((80,y),s,font=f,fill="black",spacing=16)
     d.line((80,h-180,1000,h-180),fill="black",width=2)
     d.text((80,h-140),"onebound.ch",font=font(28,False),fill="black")
     d.text((1000,h-140),number,font=font(28,False),fill="black",anchor="ra")
+    if demo:
+        shot=Image.open(ROOT/"assets"/"approved-demos"/(demo+".png")).convert("RGB")
+        shot.thumbnail((920, int(h*0.48)))
+        im.paste(shot,((w-shot.width)//2,int(h*0.42)))
+        d.text((80,int(h*0.40)-35),"LIVE PRODUCT DEMO",font=font(22,False),fill="black")
     im.save(dest)
 for p in sorted((ROOT/"content").glob("*.json")):
     job=json.loads(p.read_text())
@@ -47,7 +52,10 @@ for p in sorted((ROOT/"content").glob("*.json")):
     if not frames or len(frames)>10: raise ValueError("Invalid slide count")
     if kind in ("post","story") and len(frames)!=1: raise ValueError("Single image required")
     for i,t in enumerate(frames):
-        render(t,out/f"{i+1:02}.png",kind in ("story","reel"),i,f"{i+1:02} / {len(frames):02}" if len(frames)>1 else "")
+        demo=t.get("demo") if isinstance(t,dict) else None
+        if demo and demo not in ("roomly","insight","employio","tavola"): raise ValueError("Unknown demo")
+        t=t["text"] if isinstance(t,dict) else t
+        render(t,out/f"{i+1:02}.png",kind in ("story","reel"),i,f"{i+1:02} / {len(frames):02}" if len(frames)>1 else "",demo)
     if kind=="reel":
         args=["ffmpeg","-y"]
         for i in range(len(frames)): args+=["-loop","1","-t","3","-i",str(out/f"{i+1:02}.png")]
