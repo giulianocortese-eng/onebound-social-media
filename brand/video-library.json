@@ -1,0 +1,48 @@
+{
+  "status": "staging",
+  "policy": "Only original product recordings; visual privacy and editorial review required before publication.",
+  "sources": [
+    {
+      "name": "roomly-admin",
+      "path": "assets/roomly-admin.mp4",
+      "git_blob_sha": "64f5513f004221597524c9b72b1e1636737b502a",
+      "product": "roomly",
+      "role": "source"
+    },
+    {
+      "name": "roomly-3d",
+      "path": "assets/roomly-3d.mp4",
+      "git_blob_sha": "50f9c30f29152e8c602720ead30fdf1c4114eb84",
+      "product": "roomly",
+      "role": "source"
+    },
+    {
+      "name": "employio",
+      "path": "assets/employio.mp4",
+      "git_blob_sha": "157a8f6e0caff63fb30ec181ef4bc84fe3236328",
+      "product": "employio",
+      "role": "source"
+    },
+    {
+      "name": "insight",
+      "path": "assets/insight.mp4",
+      "git_blob_sha": "1fd0db57df16743e4a56a7bd922a620f12fa71f6",
+      "product": "insight",
+      "role": "source"
+    },
+    {
+      "name": "tavola",
+      "path": "assets/tavola.mp4",
+      "git_blob_sha": "9795f3674aecf806c917f8fc1a08f56917dbd7f8",
+      "product": "tavola",
+      "role": "source"
+    },
+    {
+      "name": "roomly-approved-reel",
+      "path": "assets/roomly-approved-reel.mp4",
+      "git_blob_sha": "794a53119c75fda95f4868a495c7816c5d2ee720",
+      "product": "roomly",
+      "role": "reference"
+    }
+  ]
+}
