@@ -1,6 +1,6 @@
 import json, re, subprocess
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 ROOT=Path(__file__).resolve().parents[1]
 LOGO=next((p for p in sorted((ROOT/"assets").glob("*")) if p.is_file() and p.stem.lower() in ("logo","img_7911") and p.suffix.lower() in (".png",".jpg",".jpeg")),None)
 def render(text, dest, vertical=False, layout=0, number="", demo=None):
@@ -39,6 +39,34 @@ def render(text, dest, vertical=False, layout=0, number="", demo=None):
         shot.thumbnail((920, int(h*0.48)))
         im.paste(shot,((w-shot.width)//2,int(h*0.42)))
         d.text((80,int(h*0.40)-35),"LIVE PRODUCT DEMO",font=font(22,False),fill="black")
+    if demo:
+        # Editorial product layout: original screenshot, neutral device frame, warm paper.
+        im=Image.new("RGB",(w,h),"#f3f0ea")
+        d=ImageDraw.Draw(im)
+        l=Image.open(LOGO).convert("RGB")
+        l=ImageOps.contain(l,(150,105))
+        # Preserve original dark logo marks; remove only white backing.
+        mask=ImageOps.invert(ImageOps.grayscale(l))
+        im.paste((24,25,23),(65,45,65+l.width,45+l.height),mask)
+        d.text((1015,85),demo.upper()+" / "+str(layout+1).zfill(2),font=font(28,False),fill="#181917",anchor="ra")
+        d.line((65,165,1015,165),fill="#b6b0a6",width=2)
+        d.multiline_text((65,220),s,font=f,fill="#181917",spacing=16)
+        top=int(h*.40); bottom=int(h*.79)
+        d.rectangle((0,top,w,bottom),fill="#e2dbce")
+        shot=Image.open(ROOT/"assets"/"approved-demos"/(demo+".png")).convert("RGB")
+        shot.thumbnail((850,bottom-top-115))
+        x=(w-shot.width)//2; y=top+(bottom-top-shot.height)//2-12
+        shadow=Image.new("RGBA",(w,h)); sd=ImageDraw.Draw(shadow)
+        sd.rounded_rectangle((x-35,y+20,x+shot.width+35,y+shot.height+65),radius=30,fill=(0,0,0,75))
+        im.paste(shadow.filter(ImageFilter.GaussianBlur(25)),(0,0),shadow.filter(ImageFilter.GaussianBlur(25)))
+        d=ImageDraw.Draw(im)
+        d.rounded_rectangle((x-24,y-25,x+shot.width+24,y+shot.height+25),radius=22,fill="#181818",outline="#77746e",width=4)
+        im.paste(shot,(x,y))
+        d.polygon([(x-24,y+shot.height+25),(x+shot.width+24,y+shot.height+25),(x+shot.width+65,y+shot.height+47),(x-65,y+shot.height+47)],fill="#b8b8b3")
+        d.line((65,bottom+40,1015,bottom+40),fill="#b6b0a6",width=2)
+        d.text((65,bottom+65),"DEMO VERSION · FICTIONAL DATA",font=font(28),fill="#181917")
+        d.text((65,bottom+110),"Alle Namen, Zahlen und Beispieldaten sind frei erfunden.",font=font(26,False),fill="#181917")
+        d.text((65,h-75),"onebound.ch",font=font(28,False),fill="#181917")
     im.save(dest)
 for p in sorted((ROOT/"content").glob("*.json")):
     job=json.loads(p.read_text())
