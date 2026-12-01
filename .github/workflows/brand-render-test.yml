@@ -50,6 +50,18 @@ jobs:
                   with Image.open(out) as im:
                       assert im.size == (1080,1920 if vertical else 1350)
           PY
+      - name: Encode and validate vertical video
+        run: |
+          ffmpeg -v error -y -loop 1 -i /tmp/onebound-test/roomly-True.png -t 3 -r 30 -c:v libx264 -pix_fmt yuv420p -movflags +faststart /tmp/onebound-test/test-reel.mp4
+          python - <<'PY'
+          import json, subprocess
+          p = '/tmp/onebound-test/test-reel.mp4'
+          info = json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',p]))
+          v = next(s for s in info['streams'] if s['codec_type']=='video')
+          assert (v['width'],v['height'],v['codec_name'],v['pix_fmt']) == (1080,1920,'h264','yuv420p')
+          assert 2.9 <= float(info['format']['duration']) <= 3.1
+          PY
+          ffmpeg -v error -i /tmp/onebound-test/test-reel.mp4 -f null -
       - uses: actions/upload-artifact@v4
         with:
           name: brand-render-preview
