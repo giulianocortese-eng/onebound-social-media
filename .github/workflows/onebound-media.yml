@@ -35,7 +35,12 @@ jobs:
           run-id: 46711692918
           github-token: ${{ github.token }}
           path: assets/approved-demos
-      - run: python scripts/render.py
+      - name: Run production publication tests (fail closed)
+        run: python quality-control/test_check.py -v
+      - name: Verify unmodified original product screenshots
+        run: python quality-control/check_sources.py
+      - name: Render legacy media (staging system not yet live)
+        run: python scripts/render.py
       - run: |
           git config user.name "ONEBOUND Automation"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
