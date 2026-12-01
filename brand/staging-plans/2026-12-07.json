@@ -1,0 +1,74 @@
+{
+  "status": "staging",
+  "timezone": "Europe/Zurich",
+  "week": "2026-12-07",
+  "posts": [
+    {
+      "date": "2026-12-07T18:00:00",
+      "format": "reel",
+      "product": "employio",
+      "template": 2,
+      "headline": "Ein Portal. Weniger Umwege.",
+      "source": "assets/employio.mp4",
+      "caption": "Krankmeldungen, interne Informationen und administrative Abläufe an einem Ort. EMPLOYIO zeigt, wie ein individuelles Mitarbeiterportal aussehen kann. Projekt starten – Link in Bio. #onebound #Mitarbeiterportal #Digitalisierung\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-08T12:15:00",
+      "format": "carousel",
+      "template": 4,
+      "slides": [
+        "Digitalisierung beginnt beim Prozess.",
+        "Welche Aufgaben wiederholen sich?",
+        "Wo gehen Informationen verloren?",
+        "Welche Schritte lassen sich verbinden?",
+        "Erst verstehen. Dann entwickeln."
+      ],
+      "caption": "Gute Software beginnt mit den richtigen Fragen. Welche Prozesse kosten euch im Alltag unnötig Zeit? #onebound #Prozessoptimierung #KMU"
+    },
+    {
+      "date": "2026-12-09T18:30:00",
+      "format": "reel",
+      "product": "tavola",
+      "template": 2,
+      "headline": "Vom ersten Klick zum Restaurantbesuch.",
+      "source": "assets/tavola.mp4",
+      "caption": "Speisekarte, Öffnungszeiten und Reservierungsanfrage: TAVOLA zeigt eine mögliche digitale Präsenz für die Gastronomie. Entdecke unsere Demo über den Link in Bio. #onebound #Gastronomie #Webdesign\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-10T12:00:00",
+      "format": "story",
+      "template": 6,
+      "headline": "Welcher Prozess kostet euch am meisten Zeit?",
+      "caption": "Welcher Prozess kostet euch am meisten Zeit? #onebound"
+    },
+    {
+      "date": "2026-12-11T12:15:00",
+      "format": "carousel",
+      "template": 9,
+      "slides": [
+        "Zu viele einzelne Tools?",
+        "Informationen liegen an verschiedenen Orten.",
+        "Abstimmungen werden kompliziert.",
+        "Individuelle Software kann Abläufe verbinden.",
+        "Digital solutions. Simplified."
+      ],
+      "caption": "Nicht jedes Unternehmen braucht dieselbe Software. Wir entwickeln digitale Lösungen passend zu euren Abläufen. #onebound #Softwareentwicklung #KMU"
+    },
+    {
+      "date": "2026-12-12T17:00:00",
+      "format": "reel",
+      "product": "insight",
+      "template": 2,
+      "headline": "Feedback sichtbar machen.",
+      "source": "assets/insight.mp4",
+      "caption": "INSIGHT zeigt, wie Mitarbeiterfeedback strukturiert dargestellt und ausgewertet werden kann. Entdecke die Demo über den Link in Bio. #onebound #Mitarbeiterfeedback #Digitalisierung\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-13T18:00:00",
+      "format": "story",
+      "template": 6,
+      "headline": "Digital solutions. Simplified.",
+      "caption": "Individuelle digitale Lösungen. onebound.ch #onebound"
+    }
+  ]
+}
