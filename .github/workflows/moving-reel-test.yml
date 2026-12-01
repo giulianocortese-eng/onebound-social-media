@@ -1,0 +1,34 @@
+name: ONEBOUND Moving Reel Test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'brand/reel_staging.py'
+      - '.github/workflows/moving-reel-test.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install Pillow==11.3.0
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: |
+          mkdir -p /tmp/reels
+          for product in roomly employio insight tavola; do
+            python brand/reel_staging.py "$product" "Digital einfacher arbeiten." "/tmp/reels/$product.mp4"
+            ffmpeg -v error -xerror -i "/tmp/reels/$product.mp4" -f null -
+          done
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          for p in Path('/tmp/reels').glob('*.mp4'):
+              s=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(p)]))['streams'][0]
+              assert (s['width'],s['height'],s['codec_name'])==(1080,1920,'h264')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: moving-reel-previews
+          path: /tmp/reels
