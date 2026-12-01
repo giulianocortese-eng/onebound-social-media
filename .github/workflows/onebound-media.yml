@@ -9,6 +9,7 @@ on:
       - 'assets/**'
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: onebound-media
   cancel-in-progress: false
@@ -26,11 +27,19 @@ jobs:
           python-version: '3.12'
       - run: pip install Pillow
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Retrieve reviewed demo snapshots
+        if: ${{ hashFiles('assets/approved-demos/roomly.png') == '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: demo-review
+          run-id: 46711692918
+          github-token: ${{ github.token }}
+          path: assets/approved-demos
       - run: python scripts/render.py
       - run: |
           git config user.name "ONEBOUND Automation"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add media/
+          git add media/ assets/approved-demos/
           if ! git diff --cached --quiet; then
             git commit -m "Generate ONEBOUND media"
             for attempt in 1 2 3 4 5; do
