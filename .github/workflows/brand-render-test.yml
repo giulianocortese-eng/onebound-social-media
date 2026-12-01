@@ -1,0 +1,42 @@
+name: ONEBOUND Brand Render Test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'brand/render_staging.py'
+      - '.github/workflows/brand-render-test.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - name: Render isolated samples
+        run: |
+          mkdir -p /tmp/onebound-test
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          p = Path('brand/render_staging.py').resolve()
+          source = p.read_text().split('for p in sorted((ROOT/"content").glob("*.json")):')[0]
+          ns = {'__file__': str(p)}
+          exec(compile(source, str(p), 'exec'), ns)
+          assert ns['LOGO'] is not None, 'Original logo missing'
+          for product in ('roomly','employio','insight','tavola'):
+              for vertical in (False, True):
+                  out = Path('/tmp/onebound-test') / f'{product}-{vertical}.png'
+                  ns['render']('Digital. Einfach.', out, vertical, 0, '', product)
+                  with Image.open(out) as im:
+                      assert im.size == (1080,1920 if vertical else 1350)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brand-render-preview
+          path: /tmp/onebound-test/
+          retention-days: 7
