@@ -1,0 +1,39 @@
+name: ONEBOUND Font Test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'brand/fonts/**'
+      - '.github/workflows/brand-font-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - name: Test original font and render sample
+        run: |
+          python - <<'PY'
+          import sys
+          from PIL import Image, ImageDraw
+          sys.path.insert(0, 'brand/fonts')
+          from load_font import font
+          im = Image.new('RGB', (1080,1350), '#faf9f6')
+          d = ImageDraw.Draw(im)
+          for bold, y in [(True,200),(False,500)]:
+              f = font(60,bold)
+              assert 'Instrument Sans' in f.getname()[0], f.getname()
+              d.text((65,y),'Räume. Neu gedacht.',font=f,fill='#181818')
+          im.save('font-test.png')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: instrument-sans-test
+          path: font-test.png
+          retention-days: 7
