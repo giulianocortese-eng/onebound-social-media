@@ -7,10 +7,11 @@ from load_font import font
 BG="#faf9f6"
 FG="#202023"
 MUTED="#777578"
-def render(layout, headline, dest, product=None, vertical=False, detail=""):
+def render(layout, headline, dest, product=None, vertical=False, detail="", second_product=None):
     if layout not in range(1,11): raise ValueError("Unknown layout")
     if layout in (1,3,5,7,8) and not product: raise ValueError("Original product required")
     if product and product not in ("roomly","employio","insight","tavola"): raise ValueError("Unknown product")
+    if layout==7 and (second_product not in ("roomly","employio","insight","tavola") or second_product==product): raise ValueError("Distinct second product required")
     w,h=1080,1920 if vertical else 1350
     im=Image.new("RGB",(w,h),BG)
     d=ImageDraw.Draw(im)
@@ -38,20 +39,31 @@ def render(layout, headline, dest, product=None, vertical=False, detail=""):
     bottom=h-240 if product else h-150
     if product:
         shot=Image.open(ROOT/"assets/approved-demos"/(product+".png")).convert("RGB")
-        top=int(h*.43)
-        if layout==3: top=int(h*.35)
-        if layout==5: top=int(h*.49)
-        if layout==7: top=int(h*.45)
-        if layout==8: top=int(h*.29)
+        top={1:420,3:390,5:470,7:400,8:360}[layout]
         if layout==8:
             block(headline,65,195,950,top-205,58)
         else:
             block(headline,65,210,950,top-230,84 if layout==1 else 72)
+        if layout==7:
+            for j,p in enumerate((product,second_product)):
+                x=65+j*485
+                src=Image.open(ROOT/"assets/approved-demos"/(p+".png")).convert("RGB")
+                src.thumbnail((450,380))
+                d.text((x,top+20),p.upper(),font=font(34,True),fill=FG)
+                im.paste(src,(x,top+85))
+                block({"roomly":"Raumplanung","employio":"Mitarbeiterportal","insight":"Mitarbeiterfeedback","tavola":"Gastronomie"}[p],x,top+430,450,100,34,False)
+            block("Demo-Version. Alle Namen, Zahlen und Beispieldaten sind frei erfunden.",65,bottom,950,100,30,False)
+            d.line((65,h-105,1015,h-105),fill="#d8d6d3",width=2)
+            d.text((65,h-75),"onebound.ch",font=font(28,False),fill=FG)
+            im.save(dest)
+            return
         d.rectangle((65,top,1015,bottom-35),fill="#e9e6df")
         shot.thumbnail((880,bottom-top-95))
-        x=(w-shot.width)//2; y=top+(bottom-35-top-shot.height)//2
+        x=(w-shot.width)//2; y=top+35 if vertical else top+(bottom-35-top-shot.height)//2
         d.rounded_rectangle((x-12,y-12,x+shot.width+12,y+shot.height+12),radius=16,fill=FG)
         im.paste(shot,(x,y))
+        if vertical and detail:
+            block(detail,100,y+shot.height+65,880,max(60,bottom-y-shot.height-120),48,False)
         block("Demo-Version. Alle Namen, Zahlen und Beispieldaten sind frei erfunden.",65,bottom,950,100,30,False)
     else:
         if layout==2:
