@@ -1,0 +1,27 @@
+name: ONEBOUND Demo Capture Test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/onebound-demo-test.yml'
+      - 'scripts/capture_demos.py'
+      - 'assets/demos.json'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/capture_demos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo-review
+          path: media/demo-previews/
+          retention-days: 1
