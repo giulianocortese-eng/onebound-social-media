@@ -18,3 +18,5 @@ jobs:
           python-version: '3.12'
       - run: pip install Pillow==11.3.0
       - run: python quality-control/test_check.py -v
+
+      - run: python quality-control/test_release_gate.py -v
