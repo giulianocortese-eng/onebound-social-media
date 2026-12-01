@@ -12,6 +12,12 @@ with sync_playwright() as p:
         try:
             response=page.goto(url,wait_until="domcontentloaded",timeout=45000)
             page.wait_for_timeout(3500)
+            # Hide the public site cookie notice for clean marketing screenshots.
+            try:
+                page.get_by_role("button",name="OK",exact=True).click(timeout=1200)
+                page.wait_for_timeout(300)
+            except Exception:
+                pass
             if not response or response.status>=400 or not page.url.startswith("https://onebound.ch/"):
                 raise RuntimeError("Unexpected response or redirect")
             print(name, response.status, page.title(), page.url)
