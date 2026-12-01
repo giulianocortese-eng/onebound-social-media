@@ -5,7 +5,7 @@ def check(manifest):
     root=Path(manifest).resolve().parent
     m=json.loads(Path(manifest).read_text())
     assert m["format"] in ("feed","carousel","reel","story"), "Unknown format"
-    assert len(re.findall(r"(?<![\\w#])#onebound(?![\\w])",m["caption"]))==1, "Exactly one #onebound required"
+    assert re.findall(r"#[\w]+", m["caption"]).count("#onebound")==1, "Exactly one #onebound required"
     assert m["template"] in range(1,11), "Unknown template"
     assert m["font"]=="Instrument Sans", "Original font required"
     assert m["visual_review"] is True, "Visual review required"
