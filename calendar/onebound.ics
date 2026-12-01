@@ -127,4 +127,29 @@ URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:metricool-450142061@onebound.ch
+DTSTAMP:20261201T215500Z
+SEQUENCE:0
+DTSTART:20261203T173000Z
+DTEND:20261203T174500Z
+SUMMARY:Instagram Reel - ROOMLY
+DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau:\
+ nhttps://static.metricool.com/planner/202612/8474456-file-1068443510231921
+ 8055.mp4\n\nMetricool: https://app.metricool.com/planner/calendar?blogId=8
+ 474456&openWithPostUuid=340005228652217330\n\nCaption:\nRaumplanung sollte
+  kein organisatorisches Hindernis sein.\n\nMit ROOMLY machen wir Räume\, 
+ Verfügbarkeiten und Buchungsprozesse digital sichtbar.\n\nFür Schulen\, 
+ Unternehmen und moderne Arbeitsumgebungen.\n\nEntdecke ROOMLY auf onebound
+ .ch – Link in Bio.\n\nHinweis: Die gezeigten Produktansichten stammen au
+ s unserer Demo-Version. Alle Namen\, Zahlen und Beispieldaten sind frei er
+ funden.\n\n#roomly #onebound #raumplanung #digitalisierung #schweiz #schul
+ entwicklung #newwork #softwareentwicklung
+ATTACH;FMTTYPE=video/mp4:https://static.metricool.com/planner/202612/847445
+ 6-file-10684435102319218055.mp4
+URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
+ uid=340005228652217330
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
