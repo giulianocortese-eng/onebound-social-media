@@ -7,28 +7,123 @@ X-WR-CALNAME:ONEBOUND - Social Media
 X-WR-TIMEZONE:Europe/Zurich
 BEGIN:VEVENT
 UID:metricool-448656315@onebound.ch
-DTSTAMP:20261201T060000Z
-SEQUENCE:1
+DTSTAMP:20261201T175300Z
+SEQUENCE:2
 DTSTART:20261201T170000Z
 DTEND:20261201T171500Z
 SUMMARY:Instagram Post - Digitalisierung vereinfachen
-DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau
- : https://static.metricool.com/planner/202612/8474456-file-1220219960615
- 2086944.png\n\nMetricool: https://app.metricool.com/planner/calendar?blo
- gId=8474456&openWithPostUuid=6517341367182249200\n\nCaption:\nDigitalisi
- erung muss nicht kompliziert sein.\n\nWarum sollten sich Unternehmen an 
- Software anpassen\, wenn sich Software auch an Unternehmen anpassen kann
- ?\n\nONEBOUND entwickelt moderne Websites\, individuelle Software\, Mita
- rbeiterportale\, Buchungssysteme und intelligente Automatisierungen.\n\n
- Was würdest du in deinem Unternehmen gerne vereinfachen?\n\nEntdecke un
- sere Lösungen auf onebound.ch oder schreib uns direkt eine Nachricht.\n
- \nONEBOUND — Digital solutions. Simplified.\n\n#onebound #digitalisier
- ung #digitalagentur #webdesignschweiz #softwareentwicklung #automatisier
- ung #kmu
-ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/8474
- 456-file-12202199606152086944.png
-URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPos
- tUuid=6517341367182249200
+DESCRIPTION:Status: Veröffentlicht\n\nVorschau:\nhttps://static.metricool.
+ com/planner/202612/8474456-file-12202199606152086944.png\n\nMetricool: htt
+ ps://app.metricool.com/planner/calendar?blogId=8474456&openWithPostUuid=65
+ 17341367182249200\n\nCaption:\nDigitalisierung muss nicht kompliziert sein
+ .\n\nWarum sollten sich Unternehmen an Software anpassen\, wenn sich Softw
+ are auch an Unternehmen anpassen kann?\n\nONEBOUND entwickelt moderne Webs
+ ites\, individuelle Software\, Mitarbeiterportale\, Buchungssysteme und in
+ telligente Automatisierungen.\n\nWas würdest du in deinem Unternehmen ger
+ ne vereinfachen?\n\nEntdecke unsere Lösungen auf onebound.ch oder schreib
+  uns direkt eine Nachricht.\n\nONEBOUND — Digital solutions. Simplified.
+ \n\n#onebound #digitalisierung #digitalagentur #webdesignschweiz #software
+ entwicklung #automatisierung #kmu
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-12202199606152086944.png
+URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
+ uid=6517341367182249200
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:metricool-449818490@onebound.ch
+DTSTAMP:20261201T175300Z
+SEQUENCE:0
+DTSTART:20261204T111500Z
+DTEND:20261204T113000Z
+SUMMARY:Instagram Carousel - Website modernisieren
+DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau:\
+ nhttps://static.metricool.com/planner/202612/8474456-file-3751587981398860
+ 040.png\nhttps://static.metricool.com/planner/202612/8474456-file-83340804
+ 51704563025.png\nhttps://static.metricool.com/planner/202612/8474456-file-
+ 6479931672175002689.png\nhttps://static.metricool.com/planner/202612/84744
+ 56-file-6025295931076613464.png\nhttps://static.metricool.com/planner/2026
+ 12/8474456-file-68034890486889036.png\n\nMetricool: https://app.metricool.
+ com/planner/calendar?blogId=8474456&openWithPostUuid=3978630272752897087\n
+ \nCaption:\nEine schöne Website allein reicht nicht. Sie muss verständli
+ ch sein\, Vertrauen schaffen und Interessenten den nächsten Schritt erlei
+ chtern.\n\nErkennst du deine Website wieder? Schreib uns.\n\n#webdesign #w
+ ebsite #kmu #digitalagentur #onebound
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-3751587981398860040.png
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-8334080451704563025.png
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-6479931672175002689.png
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-6025295931076613464.png
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-68034890486889036.png
+URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
+ uid=3978630272752897087
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:metricool-449818565@onebound.ch
+DTSTAMP:20261201T175300Z
+SEQUENCE:0
+DTSTART:20261205T160000Z
+DTEND:20261205T161500Z
+SUMMARY:Instagram Reel - Von der Idee zur Lösung
+DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau:\
+ nhttps://static.metricool.com/planner/202612/8474456-file-1796568453491576
+ 9942.mp4\n\nMetricool: https://app.metricool.com/planner/calendar?blogId=8
+ 474456&openWithPostUuid=2438281431358588903\n\nCaption:\nDu hast eine Idee
+ \, aber noch keine passende Software?\n\nWir entwickeln digitale Lösungen
+  rund um deine Anforderungen. Erzähl uns von deiner Idee.\n\n#softwareent
+ wicklung #innovation #automatisierung #onebound
+ATTACH;FMTTYPE=video/mp4:https://static.metricool.com/planner/202612/847445
+ 6-file-17965684534915769942.mp4
+URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
+ uid=2438281431358588903
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:metricool-449818609@onebound.ch
+DTSTAMP:20261201T175300Z
+SEQUENCE:0
+DTSTART:20261206T170000Z
+DTEND:20261206T171500Z
+SUMMARY:Instagram Post - Your business. Your software.
+DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau:\
+ nhttps://static.metricool.com/planner/202612/8474456-file-3811841862658022
+ 923.png\n\nMetricool: https://app.metricool.com/planner/calendar?blogId=84
+ 74456&openWithPostUuid=-4363691257519517836\n\nCaption:\nJedes Unternehmen
+  arbeitet anders. Warum sollte dann jede Software gleich sein?\n\nONEBOUND
+  entwickelt Websites\, individuelle Software und intelligente digitale Sys
+ teme\, die sich an deinem Unternehmen orientieren.\n\nDeine Anforderungen.
+  Deine Lösung.\n\n#onebound #digitalisierung #schweiz #digitalagentur
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-3811841862658022923.png
+URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
+ uid=-4363691257519517836
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:metricool-449818711@onebound.ch
+DTSTAMP:20261201T175300Z
+SEQUENCE:0
+DTSTART:20261202T110000Z
+DTEND:20261202T111500Z
+SUMMARY:Instagram Story - Digitale Prozesse
+DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau:\
+ nhttps://static.metricool.com/planner/202612/8474456-file-2150162568882863
+ 64.png\n\nMetricool: https://app.metricool.com/planner/calendar?blogId=847
+ 4456&openWithPostUuid=-8247274559616957396\n\nCaption:\nKeine separate Cap
+ tion\; Text im Story-Bild.
+ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
+ 6-file-215016256888286364.png
+URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
+ uid=-8247274559616957396
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
