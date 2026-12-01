@@ -1,0 +1,62 @@
+{
+  "status": "staging",
+  "font": "Instrument Sans",
+  "layouts": [
+    {
+      "id": 1,
+      "name": "Product Showcase",
+      "approved": true
+    },
+    {
+      "id": 2,
+      "name": "Bold Typography",
+      "approved": true
+    },
+    {
+      "id": 3,
+      "name": "Website Showcase",
+      "approved": true
+    },
+    {
+      "id": 4,
+      "name": "Educational Content",
+      "approved": true
+    },
+    {
+      "id": 5,
+      "name": "Feature Spotlight",
+      "approved": true
+    },
+    {
+      "id": 6,
+      "name": "Brand Awareness",
+      "approved": true
+    },
+    {
+      "id": 7,
+      "name": "Product Comparison",
+      "approved": true
+    },
+    {
+      "id": 8,
+      "name": "Behind the Product",
+      "approved": true
+    },
+    {
+      "id": 9,
+      "name": "Problem & Solution",
+      "approved": true
+    },
+    {
+      "id": 10,
+      "name": "Call to Action",
+      "approved": false
+    }
+  ],
+  "cta": {
+    "feed": "Projekt starten – Link in Bio",
+    "website": "https://onebound.ch",
+    "story": "Native link sticker where supported"
+  },
+  "publication": "Require reviewed render and verified original sources; no automatic release from staging"
+}
