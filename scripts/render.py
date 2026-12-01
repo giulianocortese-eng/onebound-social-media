@@ -2,7 +2,7 @@ import json, re, subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT=Path(__file__).resolve().parents[1]
-LOGO=next((p for p in sorted((ROOT/"assets").glob("*")) if p.is_file() and p.stem.lower()=="logo" and p.suffix.lower() in (".png",".jpg",".jpeg")),None)
+LOGO=next((p for p in sorted((ROOT/"assets").glob("*")) if p.is_file() and p.stem.lower() in ("logo","img_7911") and p.suffix.lower() in (".png",".jpg",".jpeg")),None)
 def render(text, dest, vertical=False, layout=0, number=""):
     w,h=1080,1920 if vertical else 1350
     im=Image.new("RGB",(w,h),"white")
