@@ -5,6 +5,9 @@ on:
     paths:
       - 'brand/render_staging.py'
       - '.github/workflows/brand-render-test.yml'
+      - 'quality-control/**'
+      - 'brand/approved-sources.json'
+      - 'brand/fonts/**'
 permissions:
   contents: read
 jobs:
@@ -17,6 +20,18 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install Pillow==11.3.0
+      - name: Verify approved original sources
+        run: python quality-control/check_sources.py
+      - name: Reject tampered original source
+        run: |
+          cp assets/approved-demos/roomly.png /tmp/roomly-original.png
+          printf 'tampered' >> assets/approved-demos/roomly.png
+          if python quality-control/check_sources.py; then
+            echo "ERROR: tampered source accepted"
+            exit 1
+          fi
+          cp /tmp/roomly-original.png assets/approved-demos/roomly.png
+          python quality-control/check_sources.py
       - name: Render isolated samples
         run: |
           mkdir -p /tmp/onebound-test
