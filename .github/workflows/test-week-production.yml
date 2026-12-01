@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - 'brand/produce_test_week.py'
+      - 'brand/reel_staging.py'
+      - 'brand/layout_engine.py'
       - 'brand/staging-plans/**'
       - '.github/workflows/test-week-production.yml'
 permissions:
