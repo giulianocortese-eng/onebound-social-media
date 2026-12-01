@@ -1,72 +1,30 @@
-
 name: ONEBOUND Media Automation
-
 on:
   workflow_dispatch:
   push:
     paths:
       - '.github/workflows/onebound-media.yml'
       - 'content/**'
-
+      - 'scripts/**'
+      - 'assets/**'
 permissions:
   contents: write
-
 concurrency:
   group: onebound-media
   cancel-in-progress: false
-
 jobs:
   generate-media:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
+    timeout-minutes: 15
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Install image tools
-        run: pip install Pillow
-
-      - name: Generate ONEBOUND test image
-        run: |
-          mkdir -p media
-
-          python <<'PY'
-          from PIL import Image, ImageDraw, ImageFont
-
-          img = Image.new("RGB", (1080, 1350), "white")
-          draw = ImageDraw.Draw(img)
-
-          bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-          regular = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-
-          headline = ImageFont.truetype(bold, 100)
-          brand = ImageFont.truetype(bold, 32)
-          small = ImageFont.truetype(regular, 28)
-
-          draw.text((80, 80), "ONEBOUND", font=brand, fill="black")
-
-          draw.multiline_text(
-              (80, 360),
-              "Digital\nsolutions.\nSimplified.",
-              font=headline,
-              fill="black",
-              spacing=20
-          )
-
-          draw.line((80, 1150, 1000, 1150), fill="black", width=2)
-          draw.text((80, 1190), "onebound.ch", font=small, fill="black")
-
-          img.save("media/onebound-test.png")
-          PY
-
-      - name: Save generated media
-        run: |
+      - run: pip install Pillow
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: python scripts/render.py
+      - run: |
           git config user.name "ONEBOUND Automation"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add media/
