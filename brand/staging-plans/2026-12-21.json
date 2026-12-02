@@ -1,0 +1,68 @@
+{
+  "status": "staging",
+  "timezone": "Europe/Zurich",
+  "week": "2026-12-21",
+  "posts": [
+    {
+      "date": "2026-12-21T18:00:00",
+      "format": "reel",
+      "template": 2,
+      "headline": "Feedback verstehen.",
+      "product": "insight",
+      "source": "assets/insight.mp4",
+      "caption": "INSIGHT zeigt, wie Mitarbeiterfeedback strukturiert sichtbar gemacht werden kann. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-22T12:15:00",
+      "format": "carousel",
+      "template": 4,
+      "slides": [
+        "Digitalisierung 2027",
+        "Prozesse hinterfragen",
+        "Informationen verbinden",
+        "Wiederkehrende Aufgaben vereinfachen",
+        "Mit klaren Zielen starten"
+      ],
+      "caption": "Welche digitalen Ziele habt ihr für 2027? Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU"
+    },
+    {
+      "date": "2026-12-23T18:30:00",
+      "format": "reel",
+      "template": 2,
+      "headline": "Raumplanung neu denken.",
+      "product": "roomly",
+      "source": "assets/roomly-admin.mp4",
+      "caption": "ROOMLY zeigt, wie Raumverfügbarkeit digital dargestellt werden kann. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-24T12:00:00",
+      "format": "story",
+      "template": 6,
+      "headline": "Frohe Weihnachten.",
+      "caption": "Wir wünschen euch frohe Weihnachten. #onebound"
+    },
+    {
+      "date": "2026-12-25T12:15:00",
+      "format": "feed",
+      "template": 6,
+      "headline": "Zeit für das Wesentliche.",
+      "caption": "Wir wünschen euch erholsame Feiertage und Zeit für das Wesentliche. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU"
+    },
+    {
+      "date": "2026-12-26T17:00:00",
+      "format": "reel",
+      "template": 2,
+      "headline": "Software passend zum Unternehmen.",
+      "product": "employio",
+      "source": "assets/employio.mp4",
+      "caption": "EMPLOYIO ist ein Beispiel dafür, wie individuelle Mitarbeiterportale gestaltet werden können. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-27T18:00:00",
+      "format": "story",
+      "template": 6,
+      "headline": "Was möchtet ihr 2027 vereinfachen?",
+      "caption": "Was möchtet ihr 2027 vereinfachen? #onebound"
+    }
+  ]
+}
