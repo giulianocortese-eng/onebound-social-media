@@ -13,7 +13,7 @@ permissions:
 jobs:
   preview:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +26,11 @@ jobs:
             sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg
           fi
       - run: python quality-control/check_sources.py
-      - run: python brand/produce_test_week.py /tmp/onebound-week
+      - run: |
+          for plan in brand/staging-plans/*.json; do
+            week=$(basename "$plan" .json)
+            python brand/produce_test_week.py "/tmp/onebound-week/$week" "$plan"
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: test-week-previews
