@@ -1,0 +1,75 @@
+{
+  "status": "staging",
+  "timezone": "Europe/Zurich",
+  "week": "2026-12-14",
+  "posts": [
+    {
+      "date": "2026-12-14T18:00:00",
+      "format": "reel",
+      "template": 2,
+      "headline": "Räume intelligent organisieren.",
+      "product": "roomly",
+      "source": "assets/roomly-admin.mp4",
+      "caption": "Wer nutzt welchen Raum? ROOMLY zeigt digitale Raumplanung für Schulen und Unternehmen. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-15T12:15:00",
+      "format": "carousel",
+      "template": 4,
+      "slides": [
+        "5 Anzeichen für ineffiziente Prozesse",
+        "Doppelte Dateneingabe",
+        "Lange Suchzeiten",
+        "Unklare Zuständigkeiten",
+        "Manuelle Abstimmungen",
+        "Verstreute Informationen"
+      ],
+      "caption": "Welche dieser Herausforderungen kennt ihr? Individuelle Software kann Abläufe verbinden. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU"
+    },
+    {
+      "date": "2026-12-16T18:30:00",
+      "format": "reel",
+      "template": 2,
+      "headline": "Informationen an einem Ort.",
+      "product": "employio",
+      "source": "assets/employio.mp4",
+      "caption": "EMPLOYIO zeigt, wie interne Informationen und administrative Aufgaben gebündelt werden können. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-17T12:00:00",
+      "format": "story",
+      "template": 6,
+      "headline": "Von der Idee zur digitalen Lösung.",
+      "caption": "Von der Idee zur digitalen Lösung. #onebound"
+    },
+    {
+      "date": "2026-12-18T12:15:00",
+      "format": "carousel",
+      "template": 4,
+      "slides": [
+        "Was macht eine gute Website aus?",
+        "Klare Navigation",
+        "Verständliche Inhalte",
+        "Mobile Darstellung",
+        "Ein klarer nächster Schritt"
+      ],
+      "caption": "Eine Website sollte Orientierung geben und Kontaktaufnahme erleichtern. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU"
+    },
+    {
+      "date": "2026-12-19T17:00:00",
+      "format": "reel",
+      "template": 2,
+      "headline": "Gastronomie beginnt online.",
+      "product": "tavola",
+      "source": "assets/tavola.mp4",
+      "caption": "TAVOLA zeigt Speisekarte, Öffnungszeiten und Reservierungsanfragen in einer digitalen Präsenz. Projekt starten – Link in Bio. #onebound #Digitalisierung #KMU\n\nBei der gezeigten Anwendung handelt es sich um eine Demo-Version. Sämtliche dargestellten Namen, Personen, Zahlen und Beispieldaten sind frei erfunden und dienen ausschliesslich der Veranschaulichung der Funktionen."
+    },
+    {
+      "date": "2026-12-20T18:00:00",
+      "format": "story",
+      "template": 6,
+      "headline": "Welche digitale Lösung fehlt euch?",
+      "caption": "Welche digitale Lösung fehlt euch? #onebound"
+    }
+  ]
+}
