@@ -22,3 +22,6 @@ Use original uploaded INSIGHT. white wordmark and bars on dark background; Rooml
 
 ## Master design approval (2026-12-01)
 User approved layouts 01–09: Product Showcase, Bold Typography, Website Showcase, Educational Content, Feature Spotlight, Brand Awareness, Product Comparison, Behind the Product, Problem & Solution. Layout 10 Call to Action requires revision. Feed and reels: Projekt starten — Link in Bio, onebound.ch; no misleading clickable graphic buttons. Stories: real link sticker to https://onebound.ch where supported, otherwise manual sticker insertion or profile-link CTA. Original Instrument Sans remains mandatory before production. Layout approval does not establish renderer compliance or media upload.
+
+## Mandatory ONEBOUND logo lockup
+Use only the original ONEBOUND symbol and wordmark. No black underline, decorative rule directly below the logo, or additional text below the lockup. Preserve original proportions and colors. Visually inspect rendered media before scheduling; reject incorrect lockups. Applies to all future stories, reels, carousels and feed posts.
