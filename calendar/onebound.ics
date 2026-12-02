@@ -110,16 +110,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:metricool-449818711@onebound.ch
-DTSTAMP:20261201T175300Z
-SEQUENCE:0
+DTSTAMP:20261202T111242Z
+SEQUENCE:1
 DTSTART:20261202T110000Z
 DTEND:20261202T111500Z
 SUMMARY:Instagram Story - Digitale Prozesse
-DESCRIPTION:Status: Automatische Veröffentlichung eingeplant\n\nVorschau:\
- nhttps://static.metricool.com/planner/202612/8474456-file-2150162568882863
- 64.png\n\nMetricool: https://app.metricool.com/planner/calendar?blogId=847
- 4456&openWithPostUuid=-8247274559616957396\n\nCaption:\nKeine separate Cap
- tion\; Text im Story-Bild.
+DESCRIPTION:Status: Veröffentlicht\n\nVorschau:\nhttps://static.metricool.
+ com/planner/202612/8474456-file-215016256888286364.png\n\nMetricool: https
+ ://app.metricool.com/planner/calendar?blogId=8474456&openWithPostUuid=-824
+ 7274559616957396\n\nCaption:\nKeine separate Caption\; Text im Story-Bild.
 ATTACH;FMTTYPE=image/png:https://static.metricool.com/planner/202612/847445
  6-file-215016256888286364.png
 URL:https://app.metricool.com/planner/calendar?blogId=8474456&openWithPostU
